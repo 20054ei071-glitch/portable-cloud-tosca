@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+<taglib>
+<!-- after this the default space is
+"http://java.sun.com/j2ee/dtds/jsptaglibrary_1_2.dtd"
+-->
+<tlibversion>1.0</tlibversion>
+<jspversion>1.1</jspversion>
+<shortname>ss</shortname>
+<urn></urn>
+<info>
+A tag library from Core Servlets and JavaServer Pages,
+http://www.coreservlets.com/.
+</info>
+<tag>
+<name>example</name>
+<tagclass>coreservlets.tags.ExampleTag</tagclass>
+<info>Simplest example: inserts one line of output</info>
+<bodycontent>EMPTY</bodycontent>
+</tag>
+<tag>
+<name>sasi</name>
+<tagclass>coreservlets.tags.SimplePrimeTag</tagclass>
+<info>Simplest example: inserts one line of output</info>
+<bodycontent>EMPTY</bodycontent>
+<attribute>
+<name>prime</name>
+<required>false</required>
+</attribute>
+<attribute>
+<name>color</name>
+<required>false</required>
+</attribute>
+<attribute>
+<name>size</name>
+<required>false</required>
+</attribute>
+</tag>
+</taglib>

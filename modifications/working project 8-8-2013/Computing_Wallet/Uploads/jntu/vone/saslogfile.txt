@@ -1,0 +1,19 @@
+org name:jntu
+org admin name:vikramreddy
+org log details:  uname:vikramreddy
+                  password:43im5w
+                 act key:  8eba8429e0d4    
+
+
+
+
+team name: tone
+
+
+employee name: sahasra reddy
+    emp logid: sahasra
+        psw  : 5kcm84
+     sec pwd : 91go8m
+   sec key:  vLBEpcvN
+ 
+ 
